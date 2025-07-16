@@ -3,11 +3,12 @@ app=FastAPI()
 import mysql.connector
 from datetime import date
 mydb=mysql.connector.connect(
-    host="localhost",
-    user="root",
-    password="root",
-    database="bill",
-    port=3306
+    host = "eyua3p.h.filess.io",
+    database = "bill_dullreport",
+    port = "61002",
+    user = "bill_dullreport",
+    password = "b6de608c9e7a8d7d7f9ff8fc7c0ffe242f06e466"
+    
 )
 mycursor=mydb.cursor()
 @app.post("/insert/")
